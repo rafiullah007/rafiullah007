@@ -9,7 +9,7 @@
 
 - 👨‍💻 All of my projects are available at [https://github.com/rafiullah007](https://github.com/rafiullah007)
 
-- 📝 I regularly write articles on [https://www.linkedin.com/in/rafiullah-naim-53991027a/](https://www.linkedin.com/in/rafiullah-naim-53991027a/)
+- 📝 I regularly write articles on [www.linkedin.com/in/md-rafiullah-al-naim-53991027a/](www.linkedin.com/in/md-rafiullah-al-naim-53991027a/)
 
 - 💬 Ask me about **Problem solvig**
 
